@@ -1,0 +1,40 @@
+{
+  "name": "radar",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/chenaowang-debug/Radar#readme",
+  "bugs": {
+    "url": "https://github.com/chenaowang-debug/Radar/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chenaowang-debug/Radar.git"
+  },
+  "license": "ISC",
+  "author": "Chenao Wang",
+  "type": "commonjs",
+  "main": "app/main.js",
+  "scripts": {
+    "dev": "vite",
+    "electron": "electron .",
+    "start": "concurrently \"vite\" \"wait-on http://localhost:5173 && electron .\"",
+    "build": "vite build"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.2.1",
+    "@vitejs/plugin-react": "^5.1.4",
+    "concurrently": "^9.2.1",
+    "electron": "^40.6.1",
+    "tailwindcss": "^4.2.1",
+    "vite": "^7.3.1",
+    "wait-on": "^9.0.4"
+  },
+  "dependencies": {
+    "better-sqlite3": "^12.6.2",
+    "playwright": "^1.58.2",
+    "playwright-extra": "^4.3.6",
+    "puppeteer-extra-plugin-stealth": "^2.11.2",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4"
+  }
+}
